@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PRUMO - Painel de finanças pessoais">
+    <title>PRUMO | Painel Financeiro</title>
+    <link rel="stylesheet" href="assets/css/output.css">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <div class="brand">
+            <span class="brand-symbol"></span>
+            <div>
+                <strong>PRUMO</strong>
+                <small>FINANÇAS PESSOAIS</small>
+            </div>
+        </div>
+
+        <nav aria-label="Menu principal">
+            <p class="menu-label">MEU ESPAÇO</p>
+
+            <a class="nav-item active" href="#" aria-current="page">
+                <span>▦</span> Visão geral
+            </a>
+            <a class="nav-item" href="#">
+                <span>☷</span> Movimentações
+            </a>
+            <a class="nav-item" href="#">
+                <span>↗</span> Investimentos
+            </a>
+            <a class="nav-item" href="#">
+                <span>◎</span> Objetivos
+            </a>
+            <a class="nav-item" href="#">
+                <span>♙</span> Meu perfil
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="avatar">MS</div>
+            <div>
+                <strong>Matheus</strong>
+                <small>Sair da conta</small>
+            </div>
+            <span class="logout">⇥</span>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar flex items-center justify-between">
+            <div class="breadcrumb">
+                Meu espaço <span>/</span>
+                <strong>Visão geral</strong>
+            </div>
+
+            <div class="header-user flex items-center gap-5">
+                <time datetime="2026-10-10">▣ &nbsp; 10 out. 2026</time>
+                <div class="avatar">MS</div>
+            </div>
+        </header>
+
+        <div class="dashboard">
+            <section class="welcome flex flex-wrap items-center justify-between gap-4">
+                <div>
+                    <h1>Olá, Matheus.</h1>
+                    <p>Veja suas finanças de outubro em um só lugar.</p>
+                </div>
+                <button class="btn-primary" type="button">
+                    + Nova movimentação
+                </button>
+            </section>
+
+            <section class="summary grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4"
+                     aria-label="Resumo financeiro">
+
+                <article class="panel balance-card">
+                    <div class="card-heading">
+                        <span>SALDO DO MÊS</span>
+                        <span class="card-icon">▣</span>
+                    </div>
+                    <h2>R$ 2.020,00</h2>
+                    <p>Receitas menos despesas</p>
+                </article>
+
+                <article class="panel">
+                    <div class="card-heading">
+                        <span>RECEITAS</span>
+                        <span class="card-icon">↑</span>
+                    </div>
+                    <h2>R$ 5.200,00</h2>
+                    <p>2 entradas neste mês</p>
+                </article>
+
+                <article class="panel">
+                    <div class="card-heading">
+                        <span>DESPESAS</span>
+                        <span class="card-icon">↓</span>
+                    </div>
+                    <h2>R$ 3.180,00</h2>
+                    <p>5 saídas neste mês</p>
+                </article>
+
+                <article class="panel">
+                    <div class="card-heading">
+                        <span>TOTAL INVESTIDO</span>
+                        <span class="card-icon">↗</span>
+                    </div>
+                    <h2>R$ 2.400,00</h2>
+                    <p>3 aplicações cadastradas</p>
+                </article>
+            </section>
+
+            <section class="dashboard-grid">
+                <article class="panel chart-panel">
+                    <div class="section-heading">
+                        <h2>Receitas e despesas</h2>
+                        <span class="period">Últimos 3 meses</span>
+                    </div>
+
+                    <div class="legend flex flex-wrap gap-5">
+                        <span><i class="dot gold"></i> Receitas</span>
+                        <span><i class="dot red"></i> Despesas</span>
+                    </div>
+
+                    <p class="chart-caption">Valores em R$</p>
+
+                    <div class="bar-chart" role="img"
+                         aria-label="Comparativo ilustrativo de receitas e despesas de agosto, setembro e outubro">
+                        <div class="axis">
+                            <span>6 mil</span>
+                            <span>4 mil</span>
+                            <span>2 mil</span>
+                            <span>0 mil</span>
+                        </div>
+
+                        <div class="plot">
+                            <div class="grid-lines"></div>
+
+                            <div class="bar-group">
+                                <div class="bar income" style="--value:76%"></div>
+                                <div class="bar expense" style="--value:51%"></div>
+                                <span class="month">Ago</span>
+                            </div>
+
+                            <div class="bar-group">
+                                <div class="bar income" style="--value:82%"></div>
+                                <div class="bar expense" style="--value:58%"></div>
+                                <span class="month">Set</span>
+                            </div>
+
+                            <div class="bar-group">
+                                <div class="bar income" style="--value:86.67%"></div>
+                                <div class="bar expense" style="--value:53%"></div>
+                                <span class="month">Out</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="panel spending-panel">
+                    <h2>Para onde o dinheiro foi</h2>
+
+                    <div class="spending-content">
+                        <div class="donut" role="img"
+                             aria-label="Total de despesas: 3.180 reais, distribuídos por cinco categorias">
+                            <div class="donut-center">
+                                <small>DESPESAS</small>
+                                <strong>R$ 3.180</strong>
+                            </div>
+                        </div>
+
+                        <ul class="categories">
+                            <li>
+                                <span><i class="dot gold"></i> Moradia</span>
+                                <strong>R$ 1.450,00</strong>
+                            </li>
+                            <li>
+                                <span><i class="dot red"></i> Alimentação</span>
+                                <strong>R$ 620,00</strong>
+                            </li>
+                            <li>
+                                <span><i class="dot bronze"></i> Transporte</span>
+                                <strong>R$ 300,00</strong>
+                            </li>
+                            <li>
+                                <span><i class="dot brown"></i> Lazer</span>
+                                <strong>R$ 180,00</strong>
+                            </li>
+                            <li>
+                                <span><i class="dot ivory"></i> Educação</span>
+                                <strong>R$ 630,00</strong>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="panel last-expense">
+                    <h2>Última despesa</h2>
+
+                    <div class="transaction">
+                        <span class="transaction-icon">↓</span>
+                        <div class="transaction-info">
+                            <h3>Curso de programação</h3>
+                            <p>09/10/2026 às 20:00 · Educação</p>
+                        </div>
+                        <strong class="expense-value">R$ 630,00</strong>
+                    </div>
+
+                    <div class="transaction-footer flex flex-wrap items-center justify-between gap-3">
+                        <button class="btn-outline" type="button">
+                            Ver movimentações
+                        </button>
+                        <button class="text-button" type="button">
+                            Editar despesa ✎
+                        </button>
+                    </div>
+                </article>
+
+                <article class="panel goal-panel">
+                    <div class="section-heading">
+                        <span class="goal-label">Próximo objetivo</span>
+                        <span class="goal-label">▣</span>
+                    </div>
+
+                    <h2>Novo notebook</h2>
+
+                    <div class="goal-values flex items-center justify-between gap-2">
+                        <p>R$ 1.600,00 de R$ 5.000,00</p>
+                        <strong>32%</strong>
+                    </div>
+
+                    <div class="progress-track"
+                         role="progressbar"
+                         aria-label="Progresso do objetivo"
+                         aria-valuenow="32"
+                         aria-valuemin="0"
+                         aria-valuemax="100">
+                        <div class="progress-fill"></div>
+                    </div>
+
+                    <button class="btn-primary" type="button">
+                        → Ver objetivo
+                    </button>
+                </article>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
