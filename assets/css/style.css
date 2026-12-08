@@ -87,9 +87,9 @@ a:focus-visible {
     position: relative;
     width: 15px;
     height: 15px;
-    background: var(--scarlet);
     transform: rotate(45deg);
     flex-shrink: 0;
+    isolation: isolate;
 }
 
 .brand-symbol::before {
@@ -98,9 +98,22 @@ a:focus-visible {
     width: 2px;
     height: 22px;
     background: var(--gold);
-    transform: rotate(-45deg);
-    top: -16px;
-    left: -2px;
+    top: 50%;
+    left: 50%;
+    transform-origin: center bottom;
+    transform: translate(-50%, -100%) rotate(-45deg);
+    border-radius: 1px;
+    z-index: 0;
+    z-index: -1;
+}
+
+.brand-symbol::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--scarlet);
+    border-radius: 2px;
+    z-index: 1;
 }
 
 .menu-label {
